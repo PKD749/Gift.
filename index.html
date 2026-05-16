@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Gift QR Page</title>
+
+<style>
+body{
+margin:0;
+height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+background:linear-gradient(135deg,#000,#111,#00ffee);
+font-family:Arial;
+overflow:hidden;
+}
+
+.container{
+text-align:center;
+}
+
+button{
+padding:18px 35px;
+font-size:22px;
+border:none;
+border-radius:15px;
+background:#00ffee;
+color:black;
+font-weight:bold;
+cursor:pointer;
+box-shadow:0 0 25px #00ffee;
+transition:0.3s;
+}
+
+button:hover{
+transform:scale(1.1);
+box-shadow:0 0 40px #00ffee;
+}
+
+.box{
+margin-top:25px;
+padding:25px;
+border-radius:20px;
+background:rgba(0,0,0,0.6);
+backdrop-filter:blur(10px);
+color:white;
+width:300px;
+display:none;
+animation:show 1s;
+box-shadow:0 0 30px #00ffee;
+}
+
+h1{
+color:#00ffee;
+}
+
+@keyframes show{
+from{
+opacity:0;
+transform:scale(0.5);
+}
+to{
+opacity:1;
+transform:scale(1);
+}
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<button onclick="openGift()">
+🎁 Tap To Open Gift
+</button>
+
+<div class="box" id="giftBox">
+<h1>Surprise ✨</h1>
+
+<p>
+read this
+</p>
+
+<p>
+ayyyo patticheee😁😁😅
+</p>
+
+</div>
+
+</div>
+
+<script>
+function openGift(){
+document.getElementById("giftBox").style.display = "block";
+}
+</script>
+
+</body>
+</html>
